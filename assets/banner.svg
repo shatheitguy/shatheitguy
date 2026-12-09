@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="452" viewBox="0 0 960 452" role="img" aria-label="Terminal: Sharqan Ahamed, Senior IT Infrastructure Engineer, Dubai">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="452" viewBox="0 0 760 452" role="img" aria-label="Terminal: Sharqan Ahamed, Senior IT Infrastructure Engineer, Dubai">
 <defs>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#12202B" stroke-width="1"/></pattern>
   <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3DFF9A"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#F43F5E"/></linearGradient>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <clipPath id="card"><rect x="1" y="1" width="958" height="450" rx="14"/></clipPath>
+  <clipPath id="card"><rect x="1" y="1" width="758" height="450" rx="14"/></clipPath>
 </defs>
 <style>
   text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',Menlo,monospace;font-size:15px;white-space:pre}
@@ -32,57 +32,13 @@
 .cur{opacity:0;animation:blink 1s step-end 8.78s infinite}
 </style>
 <g clip-path="url(#card)">
-  <rect width="960" height="452" fill="#070B10"/>
-  <rect width="960" height="452" fill="url(#grid)" opacity=".9"/>
-  <rect class="scan" x="0" y="0" width="960" height="40" fill="#22D3EE" opacity=".035"/>
-  <rect width="960" height="40" fill="#0D141C"/>
-  <line x1="0" y1="40" x2="960" y2="40" stroke="#1C2A36"/>
+  <rect width="760" height="452" fill="#070B10"/>
+  <rect width="760" height="452" fill="url(#grid)" opacity=".9"/>
+  <rect class="scan" x="0" y="0" width="760" height="40" fill="#22D3EE" opacity=".035"/>
+  <rect width="760" height="40" fill="#0D141C"/>
+  <line x1="0" y1="40" x2="760" y2="40" stroke="#1C2A36"/>
   <circle cx="24" cy="20" r="6" fill="#FF5F57"/><circle cx="44" cy="20" r="6" fill="#FEBC2E"/><circle cx="64" cy="20" r="6" fill="#28C840"/>
-  <text x="480.0" y="25" fill="#8B98A9" font-size="13" text-anchor="middle">sha@infra-core: ~ — ssh — 120×32</text>
-  <line x1="650" y1="58" x2="650" y2="406" stroke="#1C2A36" stroke-dasharray="3 5"/>
-  <text x="672" y="64" fill="#8B98A9" font-size="12">// topology --live</text>
-  <path id="l0" d="M800 92 L745 160" stroke="#1E3A4A" stroke-width="1.5" fill="none"/>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.00s" repeatCount="indefinite"><mpath href="#l0"/></animateMotion></circle>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.20s" repeatCount="indefinite"><mpath href="#l0"/></animateMotion></circle>
-<path id="l1" d="M800 92 L855 160" stroke="#1E3A4A" stroke-width="1.5" fill="none"/>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.35s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.55s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
-<path id="l2" d="M745 160 L800 228" stroke="#1E3A4A" stroke-width="1.5" fill="none"/>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.70s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.90s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
-<path id="l3" d="M855 160 L800 228" stroke="#1E3A4A" stroke-width="1.5" fill="none"/>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.05s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="2.25s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
-<path id="l4" d="M800 228 L700 300" stroke="#1E3A4A" stroke-width="1.5" fill="none"/>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.40s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="2.60s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
-<path id="l5" d="M800 228 L800 300" stroke="#1E3A4A" stroke-width="1.5" fill="none"/>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.75s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="2.95s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
-<path id="l6" d="M800 228 L900 300" stroke="#1E3A4A" stroke-width="1.5" fill="none"/>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="2.10s" repeatCount="indefinite"><mpath href="#l6"/></animateMotion></circle>
-<circle r="2.6" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.4s" begin="3.30s" repeatCount="indefinite"><mpath href="#l6"/></animateMotion></circle>
-<rect x="754.6" y="79" width="90.8" height="26" rx="6" fill="#0B1620" stroke="#8B98A9" stroke-width="1.3"/>
-<text x="800" y="96" fill="#8B98A9" font-size="11" text-anchor="middle" font-weight="700">INTERNET</text>
-<circle cx="838.4" cy="85" r="2.2" fill="#3DFF9A"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
-<rect x="714.8" y="147" width="60.4" height="26" rx="6" fill="#0B1620" stroke="#F43F5E" stroke-width="1.3"/>
-<text x="745" y="164" fill="#F43F5E" font-size="11" text-anchor="middle" font-weight="700">FW-A</text>
-<circle cx="768.2" cy="153" r="2.2" fill="#3DFF9A"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
-<rect x="824.8" y="147" width="60.4" height="26" rx="6" fill="#0B1620" stroke="#F43F5E" stroke-width="1.3"/>
-<text x="855" y="164" fill="#F43F5E" font-size="11" text-anchor="middle" font-weight="700">FW-B</text>
-<circle cx="878.2" cy="153" r="2.2" fill="#3DFF9A"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
-<rect x="769.8" y="215" width="60.4" height="26" rx="6" fill="#0B1620" stroke="#22D3EE" stroke-width="1.3"/>
-<text x="800" y="232" fill="#22D3EE" font-size="11" text-anchor="middle" font-weight="700">CORE</text>
-<circle cx="823.2" cy="221" r="2.2" fill="#3DFF9A"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
-<rect x="666.0" y="287" width="68.0" height="26" rx="6" fill="#0B1620" stroke="#3DFF9A" stroke-width="1.3"/>
-<text x="700" y="304" fill="#3DFF9A" font-size="11" text-anchor="middle" font-weight="700">WI-FI</text>
-<circle cx="727.0" cy="293" r="2.2" fill="#3DFF9A"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
-<rect x="747.0" y="287" width="106.0" height="26" rx="6" fill="#0B1620" stroke="#3DFF9A" stroke-width="1.3"/>
-<text x="800" y="304" fill="#3DFF9A" font-size="11" text-anchor="middle" font-weight="700">HYPERVISOR</text>
-<circle cx="846.0" cy="293" r="2.2" fill="#3DFF9A"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
-<rect x="858.4" y="287" width="83.2" height="26" rx="6" fill="#0B1620" stroke="#3DFF9A" stroke-width="1.3"/>
-<text x="900" y="304" fill="#3DFF9A" font-size="11" text-anchor="middle" font-weight="700">AI-NODE</text>
-<circle cx="934.6" cy="293" r="2.2" fill="#3DFF9A"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <text x="380.0" y="25" fill="#8B98A9" font-size="13" text-anchor="middle">sha@infra-core: ~ — ssh — 120×32</text>
   <text class="p0" x="34" y="92" textLength="108" lengthAdjust="spacing"><tspan fill="#3DFF9A">sha@infra</tspan><tspan fill="#E6EDF3">:</tspan><tspan fill="#22D3EE">~</tspan><tspan fill="#E6EDF3">$</tspan></text>
 <text class="c0" x="151" y="92" fill="#E6EDF3" textLength="54" lengthAdjust="spacing">whoami</text>
 <text class="o00" x="34" y="117" fill="#E6EDF3" font-weight="700">Sharqan Ahamed — Sha The IT Guy</text>
@@ -101,15 +57,12 @@
 <text class="o40" x="34" y="358" fill="#F43F5E" font-weight="700">Infrastructure isn't just IT. It's architecture.</text>
 <text class="pf" x="34" y="387" textLength="108" lengthAdjust="spacing"><tspan fill="#3DFF9A">sha@infra</tspan><tspan fill="#E6EDF3">:</tspan><tspan fill="#22D3EE">~</tspan><tspan fill="#E6EDF3">$</tspan></text>
 <rect class="cur" x="151" y="373" width="9" height="18" fill="#3DFF9A"/>
-  <text x="672" y="352" font-size="12"><tspan fill="#22D3EE">clients </tspan><tspan fill="#8B98A9">10,000+ concurrent</tspan></text>
-  <text x="672" y="372" font-size="12"><tspan fill="#22D3EE">uplinks </tspan><tspan fill="#8B98A9">HA pair · ospf · vrrp</tspan></text>
-  <text x="672" y="392" font-size="12"><tspan fill="#22D3EE">policy  </tspan><tspan fill="#8B98A9">zero-trust · per-device</tspan></text>
-  <rect y="420" width="960" height="32" fill="#0D141C"/>
-  <line x1="0" y1="420" x2="960" y2="420" stroke="#1C2A36"/>
+  <rect y="420" width="760" height="32" fill="#0D141C"/>
+  <line x1="0" y1="420" x2="760" y2="420" stroke="#1C2A36"/>
   <circle cx="24" cy="436" r="4" fill="#3DFF9A" filter="url(#glow)"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
   <text x="36" y="441" fill="#3DFF9A" font-size="12">ONLINE</text>
-  <text x="100" y="441" fill="#8B98A9" font-size="12">zero-trust · ipsec up · dnssec ok · backups verified</text>
-  <text x="936" y="441" fill="#8B98A9" font-size="12" text-anchor="end">Dubai · UTC+4</text>
+  <text x="100" y="441" fill="#8B98A9" font-size="12">sha@infra · tty1</text>
+  <text x="736" y="441" fill="#8B98A9" font-size="12" text-anchor="end">Dubai · UTC+4</text>
 </g>
-<rect x="1" y="1" width="958" height="450" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.6" opacity=".85"/>
+<rect x="1" y="1" width="758" height="450" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.6" opacity=".85"/>
 </svg>
