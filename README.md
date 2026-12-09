@@ -1,252 +1,134 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2600&pause=900&color=F43F5E&center=true&vCenter=true&width=760&lines=Sharqan+Ahamed+%E2%80%94+Sha+The+IT+Guy;Senior+IT+Infrastructure+Engineer;Cloud+%26+Cybersecurity+Strategist;Infrastructure+isn't+just+IT.+It's+architecture." alt="Sharqan Ahamed — Senior IT Infrastructure Engineer, Cloud &amp; Cybersecurity Strategist" />
+<img src="assets/banner.svg" width="100%" alt="sha@infra:~$ whoami → Sharqan Ahamed, Sha The IT Guy. Senior IT Infrastructure Engineer, Cloud &amp; Cybersecurity Strategist, Dubai, UAE." />
 
-**Dubai, UAE** &nbsp;·&nbsp; **7+ years** &nbsp;·&nbsp; secure networks, self-hosted AI, infrastructure that runs itself
+<br/>
 
-[![Website](https://img.shields.io/badge/shatheitguy.in-0B0D12?style=for-the-badge&logo=firefox&logoColor=F43F5E)](https://shatheitguy.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&labelColor=0B0D12)](https://ae.linkedin.com/in/sharqan-ahamed-8555b8169)
-[![YouTube](https://img.shields.io/badge/YouTube-0B0D12?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://www.youtube.com/@shatheitguy)
+[![Website](https://img.shields.io/badge/ssh-shatheitguy.in-3DFF9A?style=for-the-badge&logo=gnubash&logoColor=3DFF9A&labelColor=0D1117)](https://shatheitguy.in)
+[![LinkedIn](https://img.shields.io/badge/connect-LinkedIn-22D3EE?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=0D1117)](https://ae.linkedin.com/in/sharqan-ahamed-8555b8169)
+[![YouTube](https://img.shields.io/badge/stream-YouTube-F43F5E?style=for-the-badge&logo=youtube&logoColor=F43F5E&labelColor=0D1117)](https://www.youtube.com/@shatheitguy)
+![Profile views](https://komarev.com/ghpvc/?username=shatheitguy&style=for-the-badge&color=0D1117&label=PACKETS+IN)
 
 </div>
 
----
+## `~$ cat about.yml`
 
-### What I actually do
+```yaml
+name:      Sharqan Ahamed            # aka Sha The IT Guy
+role:      Senior IT Infrastructure Engineer
+based_in:  Dubai, UAE                # UTC+4
+uptime:    7+ years
 
-I design and run the infrastructure other people take for granted — the
-network under a stadium on match day, the hypervisors under the line-of-business
-apps, the backups that have to work the one time they are needed. Lately most of
-that is **self-hosted AI on my own metal** and **zero-trust networking**, because
-both turn out to be infrastructure problems rather than product ones.
+runs:
+  perimeter:   HA next-gen firewalls, IPS, site-to-site IPsec, SSL VPN
+  wireless:    10,000+ concurrent clients on match day, VLAN-segmented
+  routing:     OSPF, VRRP, QoS, DNSSEC-validating resolvers
+  zero_trust:  per-device policy; nothing trusted for where it plugged in
+  recovery:    multi-site off-site replication, and it's tested
 
-- 🔥 **Next-generation firewalls at the perimeter** — an HA firewall pair doing policy-based routing, IPS and application control with site-to-site IPsec and SSL VPN, and open-source firewalls where I want the rules, the IDS and the logs to be mine: community threat intelligence and intrusion detection inline, the whole estate segmented behind both
-- 🛰️ **Wireless that holds under load** — VLAN-segmented, controller-managed, 10,000+ concurrent clients on match day without a support queue
-- 🧭 **Routing and switching by hand** — enterprise routers, switches and access points: VLANs, OSPF, VRRP, QoS that survives a full stadium, a validating DNS resolver with DNSSEC
-- 🐾 **Alfa and her squad** — my own agents, on my own models and my own hardware. **Alfa** is the catgirl assistant I actually talk to all day, in chat, across the estate; she runs a squad of specialists, and **Alfa Cody** is the techie of the group — he lives in the repositories
-- 🔐 **Zero trust, in practice** — modern VPN tunnels instead of a flat LAN, per-device policy, nothing trusted because of where it plugged in
-- 💾 **Disaster recovery that is tested** — multi-site off-site replication on self-hosted storage
-- 🧠 **Building with Alfa Cody, hands on the wheel** — I decide the structure, the data model and what "done" means; Cody writes the passes and I review every one
-- 📦 **Open source** — [NoCapOS](https://github.com/shatheitguy/nocapos), a home server OS that turns any PC or Raspberry Pi into your own cloud, [IT-Vault](https://github.com/shatheitguy/it-vault), an asset register and helpdesk for whoever *is* the IT department, [FormCraft](https://github.com/shatheitguy/formcraft), a self-hosted form builder that speaks English, Arabic and Tamil, and [ALFA Launcher](https://github.com/shatheitguy/alfa-launcher), the Android home screen I wanted on my own phone, and [ZeroLeakage](https://github.com/shatheitguy/ZeroLeakage), a privacy shield for Windows and Android that stops your devices talking behind your back — with the templates for my containers in [one repository](https://github.com/shatheitguy/unraid-templates)
+builds:
+  - self-hosted tools and Android apps
+  - with Alfa & her squad: my own agents, my own models, my own metal
 
----
+motto: "Infrastructure isn't just IT. It's architecture."
+```
 
-### Featured work
+## `~$ ./featured --app calender`
 
 <table>
 <tr>
-<td width="55%" valign="top">
-
-**[IT-Vault](https://github.com/shatheitguy/it-vault)** · AGPL-3.0
-
-Self-hosted IT asset register and helpdesk. Assets, contracts, tickets, LDAP
-sync, printable QR tags, e-signed handovers, and an offline-first Android
-companion that works with no signal in a store room.
-
-One-line install, brings no database of its own.
-
-`Python` `Flask` `Kotlin` `Docker` `MariaDB`
-
-![stars](https://img.shields.io/github/stars/shatheitguy/it-vault?style=flat-square&color=F43F5E&labelColor=0B0D12)
-![release](https://img.shields.io/github/v/release/shatheitguy/it-vault?style=flat-square&color=1F2430&labelColor=0B0D12)
-![last commit](https://img.shields.io/github/last-commit/shatheitguy/it-vault?style=flat-square&color=1F2430&labelColor=0B0D12)
-![licence](https://img.shields.io/github/license/shatheitguy/it-vault?style=flat-square&color=1F2430&labelColor=0B0D12)
-
-[Project site](https://shatheitguy.github.io/it-vault/) · [Releases](https://github.com/shatheitguy/it-vault/releases)
-
+<td width="40%" align="center" valign="middle">
+<a href="https://github.com/shatheitguy/tearoff-calendar">
+<img src="https://raw.githubusercontent.com/shatheitguy/tearoff-calendar/master/website/img/shot-daily.jpg" width="48%" alt="Calender daily tear-off page with Tamil panchangam and prayer times" />
+<img src="https://raw.githubusercontent.com/shatheitguy/tearoff-calendar/master/website/img/shot-dark.jpg" width="48%" alt="Calender month sheet in pure black dark mode" />
+</a>
 </td>
-<td width="45%" valign="top">
+<td width="60%" valign="top">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shatheitguy&theme=github_dark" alt="Languages across my repositories" />
+### [📅 Calender](https://github.com/shatheitguy/tearoff-calendar)
 
-**[shaclick](https://github.com/shatheitguy/shaclick)**
+A tear-off paper calendar for Android. Pull a corner and the page rips under
+your finger; swipe up and yesterday sticks back on, crumpled.
 
-![stars](https://img.shields.io/github/stars/shatheitguy/shaclick?style=flat-square&color=F43F5E&labelColor=0B0D12)
-![language](https://img.shields.io/github/languages/top/shatheitguy/shaclick?style=flat-square&color=1F2430&labelColor=0B0D12)
+```diff
++ tear-off day, wall-month and year pages
++ tamil panchangam & hijri dates, computed on-device
++ prayer times, notifications, home-screen widget
++ uae & regional holidays as festival stickers
++ pure black dark mode · material you · in-app updates
+```
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+[![release](https://img.shields.io/github/v/release/shatheitguy/tearoff-calendar?style=flat-square&label=release&color=3DFF9A&labelColor=0D1117)](https://github.com/shatheitguy/tearoff-calendar/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/shatheitguy/tearoff-calendar/total?style=flat-square&label=downloads&color=22D3EE&labelColor=0D1117)](https://github.com/shatheitguy/tearoff-calendar/releases)
+![stack](https://img.shields.io/badge/stack-Expo_·_React_Native_·_TS-F43F5E?style=flat-square&labelColor=0D1117)
 
-**[NoCapOS](https://github.com/shatheitguy/nocapos)** · MIT
-
-A free, open-source home server OS on Debian 13. Install it from a USB stick or
-SD card and a PC, mini PC or Raspberry Pi becomes your own personal cloud: a
-native desktop on the screen and the same desktop from any browser, ZFS
-storage, file sharing and backups, a firewall and network ad blocker, virtual
-machines, a Docker App Store, local AI agents, and a phone app that keeps it
-all linked. Already on Debian, Ubuntu or Raspberry Pi OS? One line installs it.
-
-`Go` `React` `TypeScript` `Debian` `Docker` `Kotlin`
-
-![release](https://img.shields.io/github/v/release/shatheitguy/nocapos?style=flat-square&color=F43F5E&labelColor=0B0D12)
-![last commit](https://img.shields.io/github/last-commit/shatheitguy/nocapos?style=flat-square&color=1F2430&labelColor=0B0D12)
-![licence](https://img.shields.io/github/license/shatheitguy/nocapos?style=flat-square&color=1F2430&labelColor=0B0D12)
-
-[Project site](https://shatheitguy.github.io/nocapos/) · [Download](https://github.com/shatheitguy/nocapos/releases/latest) · [Releases](https://github.com/shatheitguy/nocapos/releases)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**[ALFA Launcher](https://github.com/shatheitguy/alfa-launcher)** · MIT
-
-A sci-fi Android home screen for people who run IT. An orbit dial around a
-battery hub, a 3D All Apps orbit you spin and tilt with one finger, neon orb
-icons, and wallpapers (fluid glass, 3D depth, matte minimal or your own photos)
-set as the real system wallpaper in your accent colour. Fifteen IT tools a tap
-from home: speed test, Wi-Fi signal, SSL checker, Wake-on-LAN, QR codes, ping,
-DNS, subnet calculator and more. Updates itself from GitHub Releases.
-
-`Kotlin` `Android` `GitHub Actions` `GitHub Pages`
-
-![release](https://img.shields.io/github/v/release/shatheitguy/alfa-launcher?style=flat-square&color=F43F5E&labelColor=0B0D12)
-![last commit](https://img.shields.io/github/last-commit/shatheitguy/alfa-launcher?style=flat-square&color=1F2430&labelColor=0B0D12)
-![licence](https://img.shields.io/github/license/shatheitguy/alfa-launcher?style=flat-square&color=1F2430&labelColor=0B0D12)
-
-[Project site](https://shatheitguy.github.io/alfa-launcher/) · [Download APK](https://github.com/shatheitguy/alfa-launcher/releases/latest/download/alfa-launcher.apk) · [Releases](https://github.com/shatheitguy/alfa-launcher/releases)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**[FormCraft](https://github.com/shatheitguy/formcraft)** · MIT
-
-Self-hosted form builder. Drag-and-drop forms with ten field types, templates
-and scored quizzes, a submissions table with charts and CSV export, roles that
-limit a viewer to the forms they report on, and email and Telegram alerts.
-Forms run in English, Arabic (right-to-left) and Tamil, and a respondent can
-switch language mid-form. Every form gets its own link and, optionally, its own
-port for a reverse proxy or Cloudflare.
-
-One-line install: bundled PostgreSQL, your own, or SQLite. One image for all three.
-
-`TypeScript` `Next.js` `Prisma` `Docker` `PostgreSQL`
-
-![last commit](https://img.shields.io/github/last-commit/shatheitguy/formcraft?style=flat-square&color=F43F5E&labelColor=0B0D12)
-![licence](https://img.shields.io/github/license/shatheitguy/formcraft?style=flat-square&color=1F2430&labelColor=0B0D12)
-
-[Project site](https://shatheitguy.github.io/formcraft/) · [Container template](https://github.com/shatheitguy/unraid-templates)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**[ZeroLeakage](https://github.com/shatheitguy/ZeroLeakage)** · Windows + Android
-
-*Zero bits leaked.* A privacy shield that cuts telemetry, trackers and unknown
-apps off the network. On Android it is a real on-device DNS firewall: a local
-VPN that routes only DNS, names the app behind every lookup, filters it through
-AdGuard-style lists (OISD, HaGeZi, StevenBlack and more) and resolves the rest
-over DNS-over-HTTPS with DNSSEC, with per-app kill switches, a Strict Guard
-"ask to connect" mode and a packet inspector down to the country each IP lives
-in. Or skip the VPN entirely with Lite mode on Android's Private DNS. On Windows:
-a dark-glass command centre that starts with the PC, lives in the tray and scans
-through Microsoft Defender.
-
-`Kotlin` `Jetpack Compose` `C#` `WPF` `.NET` `WiX`
-
-![release](https://img.shields.io/github/v/release/shatheitguy/ZeroLeakage?style=flat-square&color=00F5A0&labelColor=0B0D12)
-![last commit](https://img.shields.io/github/last-commit/shatheitguy/ZeroLeakage?style=flat-square&color=1F2430&labelColor=0B0D12)
-
-[Project site](https://shatheitguy.github.io/ZeroLeakage/) · [Releases](https://github.com/shatheitguy/ZeroLeakage/releases/latest)
+[![Download APK](https://img.shields.io/badge/↓_Calender.apk-3DFF9A?style=for-the-badge&logo=android&logoColor=0D1117)](https://github.com/shatheitguy/tearoff-calendar/releases/latest/download/Calender.apk)
+[![Website](https://img.shields.io/badge/website-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE)](https://shatheitguy.github.io/tearoff-calendar/)
+[![Live demo](https://img.shields.io/badge/live_demo-0D1117?style=for-the-badge&logo=gnubash&logoColor=F43F5E)](https://shatheitguy.github.io/tearoff-calendar/app/)
 
 </td>
 </tr>
 </table>
 
----
+## `~$ ls -la ~/projects`
 
-### The stack I reach for
+| repo | what it does | stack | ver |
+| :-- | :-- | :-- | :-: |
+| **[nocapos/](https://github.com/shatheitguy/nocapos)** | Home server OS: any PC or Raspberry Pi becomes your own cloud. Web desktop, ZFS, App Store, local AI | `go` `react` `debian` | ![](https://img.shields.io/github/v/release/shatheitguy/nocapos?style=flat-square&label=&color=0D1117) |
+| **[it-vault/](https://github.com/shatheitguy/it-vault)** | IT asset register & helpdesk: tickets, contracts, LDAP sync, QR tags, offline Android companion | `python` `flask` `kotlin` | ![](https://img.shields.io/github/v/release/shatheitguy/it-vault?style=flat-square&label=&color=0D1117) |
+| **[ZeroLeakage/](https://github.com/shatheitguy/ZeroLeakage)** | On-device DNS firewall for Android + privacy shield for Windows. Per-app kill switches | `kotlin` `c#` `.net` | ![](https://img.shields.io/github/v/release/shatheitguy/ZeroLeakage?style=flat-square&label=&color=0D1117) |
+| **[formcraft/](https://github.com/shatheitguy/formcraft)** | Self-hosted form builder: quizzes, charts, CSV, English / Arabic RTL / Tamil. One-line Docker install | `ts` `next.js` `postgres` | ![](https://img.shields.io/github/v/release/shatheitguy/formcraft?style=flat-square&label=&color=0D1117) |
+| **[alfa-launcher/](https://github.com/shatheitguy/alfa-launcher)** | Sci-fi Android home screen: orbit dial, 3D app orbit, 15 IT tools a tap away | `kotlin` | ![](https://img.shields.io/github/v/release/shatheitguy/alfa-launcher?style=flat-square&label=&color=0D1117) |
+| **android-suite/** | Calm, iOS-style apps: [Phone](https://github.com/shatheitguy/phone-android) · [Contacts](https://github.com/shatheitguy/contacts-android) · [Messages](https://github.com/shatheitguy/messages-android) · [Files](https://github.com/shatheitguy/files-android) · [Photos](https://github.com/shatheitguy/photos-android) · [Dot Land](https://github.com/shatheitguy/dotland-android) | `kotlin` `compose` | ![](https://img.shields.io/badge/6_apps-0D1117?style=flat-square) |
+| **[kickthatout/](https://github.com/shatheitguy/kickthatout)** | Kick tracking and bloat apps off Android over ADB. No root | `powershell` | ![](https://img.shields.io/badge/script-0D1117?style=flat-square) |
 
-**Virtualisation & storage**
-![Hypervisors](https://img.shields.io/badge/Hypervisors-F43F5E?style=flat-square&labelColor=0B0D12)
-![Clustered virtualisation](https://img.shields.io/badge/Clustered%20virtualisation-1F2430?style=flat-square&labelColor=0B0D12)
-![ZFS storage](https://img.shields.io/badge/ZFS%20storage-1F2430?style=flat-square&labelColor=0B0D12)
-![Distributed storage](https://img.shields.io/badge/Distributed%20storage-1F2430?style=flat-square&labelColor=0B0D12)
-![Containers](https://img.shields.io/badge/Containers-1F2430?style=flat-square&labelColor=0B0D12)
-![Container orchestration](https://img.shields.io/badge/Container%20orchestration-1F2430?style=flat-square&labelColor=0B0D12)
-
-**Network & security**
-![Next-gen firewalls](https://img.shields.io/badge/Next--gen%20firewalls-F43F5E?style=flat-square&labelColor=0B0D12)
-![Open-source firewalls](https://img.shields.io/badge/Open--source%20firewalls-1F2430?style=flat-square&labelColor=0B0D12)
-![Enterprise routing](https://img.shields.io/badge/Enterprise%20routing-1F2430?style=flat-square&labelColor=0B0D12)
-![Enterprise switching](https://img.shields.io/badge/Enterprise%20switching-1F2430?style=flat-square&labelColor=0B0D12)
-![Managed Wi-Fi](https://img.shields.io/badge/Managed%20Wi--Fi-1F2430?style=flat-square&labelColor=0B0D12)
-![VPN](https://img.shields.io/badge/VPN-1F2430?style=flat-square&labelColor=0B0D12)
-![Intrusion detection](https://img.shields.io/badge/Intrusion%20detection-1F2430?style=flat-square&labelColor=0B0D12)
-![Threat intelligence](https://img.shields.io/badge/Threat%20intelligence-1F2430?style=flat-square&labelColor=0B0D12)
-
-**Cloud & edge**
-![Public cloud](https://img.shields.io/badge/Public%20cloud-F43F5E?style=flat-square&labelColor=0B0D12)
-![Hybrid cloud](https://img.shields.io/badge/Hybrid%20cloud-1F2430?style=flat-square&labelColor=0B0D12)
-![CDN & edge](https://img.shields.io/badge/CDN%20%26%20edge-1F2430?style=flat-square&labelColor=0B0D12)
-![Reverse proxy](https://img.shields.io/badge/Reverse%20proxy-1F2430?style=flat-square&labelColor=0B0D12)
-
-**Self-hosted AI & automation**
-![Local LLMs](https://img.shields.io/badge/Local%20LLMs-F43F5E?style=flat-square&labelColor=0B0D12)
-![Model serving](https://img.shields.io/badge/Model%20serving-1F2430?style=flat-square&labelColor=0B0D12)
-![Workflow automation](https://img.shields.io/badge/Workflow%20automation-1F2430?style=flat-square&labelColor=0B0D12)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-**Observability**
-![Monitoring & alerting](https://img.shields.io/badge/Monitoring%20%26%20alerting-F43F5E?style=flat-square&labelColor=0B0D12)
-![Dashboards](https://img.shields.io/badge/Dashboards-1F2430?style=flat-square&labelColor=0B0D12)
-
----
-
-### How I build
-
-I ship software the same way I ship infrastructure: decide the shape first,
-then move quickly and check the result. Knowing the structure is the part that
-does not delegate — the data model, where state lives, what breaks under load,
-what "finished" actually means. The typing delegates fine.
-
-So I build with an agent in the loop and my hands on the wheel — mostly
-**Alfa Cody**, the techie of Alfa's squad. They are mine: my own models, my
-own hardware, reachable from my phone. Alfa runs the day; Cody lives in the
-repositories. I specify and review, Cody writes the passes, and nothing lands
-that I have not read.
-
-It is how a one-person IT department ships a web app, an Android client, a
-one-line installer and a test suite in the same month — and why every commit
-message in [IT-Vault](https://github.com/shatheitguy/it-vault) explains *why*,
-not just what.
-
-![Alfa Cody](https://img.shields.io/badge/Alfa%20Cody-my%20own%20agent-F43F5E?style=flat-square&labelColor=0B0D12)
-![Alfa](https://img.shields.io/badge/Alfa-the%20squad%20lead-0B0D12?style=flat-square&labelColor=0B0D12)
-![AI coding assistants](https://img.shields.io/badge/AI%20coding%20assistants-0B0D12?style=flat-square&labelColor=0B0D12)
-![Local models](https://img.shields.io/badge/local%20models-0B0D12?style=flat-square&labelColor=0B0D12)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-0B0D12?style=flat-square&logo=flask&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
----
-
-### The numbers
+## `~$ cat /etc/stack.conf`
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shatheitguy&theme=github_dark" alt="Profile summary" width="98%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cdebian%2Craspberrypi%2Cdocker%2Cbash%2Cpowershell%2Cnginx%2Cgit%2Cgithubactions&theme=dark" />
+  <img alt="Linux, Debian, Raspberry Pi, Docker, Bash, PowerShell, Nginx, Git, GitHub Actions" src="https://skillicons.dev/icons?i=linux,debian,raspberrypi,docker,bash,powershell,nginx,git,githubactions&theme=light" />
+</picture>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Cts%2Creact%2Cnextjs%2Cpy%2Cflask%2Cgo%2Ccs%2Cpostgres%2Cmysql&theme=dark" />
+  <img alt="Kotlin, Android, TypeScript, React, Next.js, Python, Flask, Go, C#, PostgreSQL, MySQL" src="https://skillicons.dev/icons?i=kotlin,androidstudio,ts,react,nextjs,py,flask,go,cs,postgres,mysql&theme=light" />
+</picture>
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shatheitguy&theme=github_dark" alt="Commit and star totals" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shatheitguy&theme=github_dark&utcOffset=4" alt="When I commit, UTC+4" />
+<br/><br/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=shatheitguy&theme=dark&background=0B0D12&border=1F2430&ring=F43F5E&fire=F43F5E&currStreakLabel=F43F5E&hide_border=false" alt="Contribution streak" />
+![firewall](https://img.shields.io/badge/firewall-HA_NGFW_·_IPS-F43F5E?style=flat-square&labelColor=0D1117)
+![vpn](https://img.shields.io/badge/vpn-IPsec_·_SSL_·_zero_trust-F43F5E?style=flat-square&labelColor=0D1117)
+![routing](https://img.shields.io/badge/routing-OSPF_·_VRRP_·_QoS-22D3EE?style=flat-square&labelColor=0D1117)
+![wifi](https://img.shields.io/badge/wi--fi-10k%2B_clients-22D3EE?style=flat-square&labelColor=0D1117)
+![dns](https://img.shields.io/badge/dns-DNSSEC-22D3EE?style=flat-square&labelColor=0D1117)
+<br/>
+![virtualisation](https://img.shields.io/badge/virtualisation-clustered-3DFF9A?style=flat-square&labelColor=0D1117)
+![storage](https://img.shields.io/badge/storage-ZFS_·_distributed-3DFF9A?style=flat-square&labelColor=0D1117)
+![dr](https://img.shields.io/badge/disaster_recovery-tested-3DFF9A?style=flat-square&labelColor=0D1117)
+![ai](https://img.shields.io/badge/ai-local_LLMs_·_self--hosted-3DFF9A?style=flat-square&labelColor=0D1117)
+![cloud](https://img.shields.io/badge/cloud-hybrid_·_edge-3DFF9A?style=flat-square&labelColor=0D1117)
 
 </div>
 
----
-
-### Contribution snake
+## `~$ git log --stat --author=sha`
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shatheitguy&theme=github_dark" />
+  <img alt="Contribution summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shatheitguy&theme=github" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shatheitguy&theme=github_dark" />
+  <img height="165" alt="Commit and star totals" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shatheitguy&theme=github" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=shatheitguy&hide_border=true&background=0D1117&ring=3DFF9A&fire=F43F5E&currStreakLabel=3DFF9A&sideLabels=22D3EE&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&stroke=30363D" />
+  <img height="165" alt="Contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=shatheitguy&hide_border=true&background=FFFFFF&ring=0E9F6E&fire=E11D48&currStreakLabel=0E9F6E&sideLabels=0E7490&dates=57606A&currStreakNum=24292F&sideNums=24292F&stroke=D0D7DE" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shatheitguy/shatheitguy/output/github-snake-dark.svg" />
@@ -256,12 +138,9 @@ not just what.
 
 </div>
 
----
+## `~$ exit`
 
-<div align="center">
-
-**Infrastructure isn't just IT. It's architecture.**
-
-<sub>Something in here worth a conversation? <a href="https://shatheitguy.in">shatheitguy.in</a></sub>
-
-</div>
+```console
+logout
+Connection to shatheitguy.in closed.  # say hi: https://shatheitguy.in
+```
